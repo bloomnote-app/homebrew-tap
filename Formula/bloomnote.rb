@@ -16,8 +16,8 @@ class Bloomnote < Formula
       `bloomnote` is a lightweight launcher that delegates to the signed CLI
       bundled inside Bloomnote.app:
 
-        1. Install Bloomnote for macOS: https://bloomnote.fun
-        2. Open Bloomnote -> Settings -> AI Skill and enable Local AI Control.
+        1. Install and open Bloomnote for macOS: https://bloomnote.fun
+        2. MCP & CLI Service is enabled by default in Settings -> MCP & CLI.
         3. Verify with: bloomnote status
 
       If Bloomnote.app is installed outside /Applications, set:

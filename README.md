@@ -17,11 +17,13 @@ brew install bloomnote
 
 ## Verify
 
-1. Make sure **Bloomnote.app** is installed and **Settings → AI Skill → Local AI Control** is turned on.
+1. Make sure **Bloomnote.app** is installed and open (**Settings → MCP & CLI → MCP & CLI Service** is enabled by default).
 2. Run:
 
 ```bash
 bloomnote status
 ```
+
+After installing, you can also ask your AI assistant (Claude Code, Codex, Cursor, etc.) to use the `bloomnote` CLI directly.
 
 Source & MCP setup instructions: https://github.com/bloomnote-app/bloomnote-cli
