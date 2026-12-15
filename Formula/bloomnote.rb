@@ -2,7 +2,7 @@ class Bloomnote < Formula
   desc "Command-line and MCP launcher for Bloomnote on macOS"
   homepage "https://bloomnote.fun"
   url "https://github.com/bloomnote-app/bloomnote-cli/releases/download/v0.2.0/bloomnote-homebrew-0.2.0.tar.gz"
-  sha256 "bc3ddb7792421159c4d52f085c5e32497a91ab79a1b025a58e5a42353a8cd07a"
+  sha256 "72a31927086f629c055da1070a3929ef2bba83ffc473b594f6fa68e11ff75e75"
   license "MIT"
 
   depends_on :macos
