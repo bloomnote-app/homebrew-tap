@@ -1,8 +1,8 @@
 class Bloomnote < Formula
   desc "Command-line and MCP launcher for Bloomnote on macOS"
-  homepage "https://bloomnote.fun"
-  url "https://github.com/bloomnote-app/bloomnote-cli/releases/download/v0.2.0/bloomnote-homebrew-0.2.0.tar.gz"
-  sha256 "016bb23e7d58ab5c940fc737848c310f8071483892d5f44101171a6b7fea563a"
+  homepage "https://bloomnote.ink"
+  url "https://github.com/bloomnote-app/bloomnote-cli/releases/download/v0.2.1/bloomnote-homebrew-0.2.1.tar.gz"
+  sha256 "76e6336cc6ad022a25215cbe72d5e1614becc24c8a614849da90c7f93e6d9291"
   license "MIT"
 
   depends_on :macos
@@ -16,7 +16,7 @@ class Bloomnote < Formula
       `bloomnote` is a lightweight launcher that delegates to the signed CLI
       bundled inside Bloomnote.app:
 
-        1. Install and open Bloomnote for macOS: https://bloomnote.fun
+        1. Install and open Bloomnote for macOS: https://bloomnote.ink
         2. MCP & CLI Service is enabled by default in Settings -> MCP & CLI.
         3. Verify with: bloomnote status
 

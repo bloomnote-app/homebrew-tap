@@ -1,6 +1,6 @@
 # Homebrew Tap for Bloomnote
 
-Official Homebrew tap for [Bloomnote](https://bloomnote.fun) CLI & MCP launcher on macOS.
+Official Homebrew tap for [Bloomnote](https://bloomnote.ink) CLI & MCP launcher on macOS.
 
 ## Install
 
